@@ -1,0 +1,22 @@
+theme: jekyll-theme-cayman
+title: Str8lines - Carnet d'un Dev en roue libre
+description: Un blog pour les devs de tout bords. Des retours d'expériences et réflexions autour du web, game dev, de l'architecture, des infras...
+
+url: https://str8lines-io.github.io
+baseurl: /blog
+permalink: /:title/
+
+timezone: Europe/Paris
+markdown: kramdown
+
+exclude:
+  - _notes/
+  - _models/
+  - _layouts/
+  - _includes/
+  - docker-compose.yml
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - node_modules/

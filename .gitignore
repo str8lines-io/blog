@@ -1,0 +1,14 @@
+# Obsidian
+.obsidian/
+.trash/
+
+# Jekyll / Ruby local
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+
+# Système / Éditeurs
+.DS_Store
+Thumbs.db
